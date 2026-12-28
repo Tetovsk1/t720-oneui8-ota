@@ -17,8 +17,8 @@ ZIP SHA-256, then installs the update through TWRP.
 ## r1 files
 
 - Full ZIP: `2_OneUI8_SM-T720_20261227.1_r1_t720_wifi.zip`
-- Size: `2980335534` bytes
-- SHA-256: `e48dd1d6ee040dbec3a7f287c053cef4a001e8ae8e972200ab9fd57588b3ce8a`
-- Release parts: `.zip.001` (1,500,000,000 bytes) + `.zip.002` (1,480,335,534 bytes)
+- Size: `2980336140` bytes
+- SHA-256: `cabdfae27ccca3575d47673f076a302869980ea97dcadb9beb72e9e855c50d3d`
+- Release parts: `.zip.001` (1,500,000,000 bytes) + `.zip.002` (1,480,336,140 bytes)
 - Join parts: `cat 2_OneUI8_SM-T720_20261227.1_r1_t720_wifi.zip.00* > 2_OneUI8_SM-T720_20261227.1_r1_t720_wifi.zip`
   (or extract with 7-Zip on Windows), then verify the SHA-256.
