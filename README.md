@@ -42,7 +42,7 @@ release parts, checks their SHA-256 and the full ZIP SHA-256, then installs thro
 
 - Enlarged status bar icons by ~30% (Wi-Fi, mobile signal/network, Bluetooth, alarm, DND, location, hotspot, VPN, silent/vibrate and notification icons); battery and date/time unchanged.
 - Fixed Settings crash when opening App info (from Recents or Settings > Apps).
-- Keeps all r3.4/r3.3/r3.2/r3.1/r3/r2/r1 fixes.
+- Keeps all the previous changes and fixes.
 
 ## Previous releases
 
